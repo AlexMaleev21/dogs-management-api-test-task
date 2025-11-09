@@ -6,7 +6,7 @@ namespace CodebridgeTestTask.Modules
 {
     public static class CoreModule
     {
-        //Registration of all IRequestHandler methods realizations
+        //Registration of all IRequestHandler realizations
         public static IServiceCollection AddCore(this IServiceCollection services, IConfiguration configuration)
         {
             services.Scan(scan => scan
